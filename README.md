@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td><code><strong>Applied Economist PhD candidate &amp; AI Developer</strong></code></td>
+    <td><code><strong>Applied Economics PhD candidate &amp; AI Developer</strong></code></td>
     <td>
       <a href="https://aurvl.github.io/portfolio/#contact-form">
         <img
