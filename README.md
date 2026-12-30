@@ -2,10 +2,6 @@
   <img src="./assets/profile-banner.svg" alt="Aurel Vehi — PhD candidate in Economics" width="100%">
 </p>
 
-## About me
-
-PhD candidate in Economics | Data Scientist
-
 ## Research interests
 
 - Applied Econometrics
