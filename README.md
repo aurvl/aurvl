@@ -1,16 +1,22 @@
-<table>
-  <tr>
-    <td><code><strong>Applied Economics PhD candidate &amp; AI Developer</strong></code></td>
-    <td>
-      <a href="https://aurvl.github.io/portfolio/#contact-form">
-        <img
-          src="https://img.shields.io/badge/-Contact-blue?logo=gmail&logoColor=white&style=flat"
-          alt="Contact"
-        >
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Aurel Vehi — PhD candidate in Economics" width="100%">
+</p>
+
+## About me
+
+PhD candidate in Economics | Data Scientist
+
+## Research interests
+
+- Applied Econometrics
+- Time Series Analysis
+- Economic Modelling
+- Machine Learning
+- Forecasting Systems
+
+## Technical stack
+
+`Python` · `R` · `SQL` · `Git` · `LaTeX`
 
 <!-- PROJECTS_START -->
 ## **Last Projects**
